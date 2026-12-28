@@ -1,5 +1,5 @@
 // ---------------------------------------------------------------- Pengaturan
-const PEMISAH = ",";   // ganti "." bila ingin 22.000
+const PEMISAH = ".";   // ganti "." bila ingin 22.000
 
 const $ = (s, e = document) => e.querySelector(s);
 const $$ = (s, e = document) => [...e.querySelectorAll(s)];
